@@ -4,12 +4,12 @@ Official public repository hosting Privacy Policies, Terms & Conditions, Android
 
 ## Live Policy URLs (GitHub Pages)
 
-- **Main Policy Hub:** `https://dearrajanish.github.io/varsha-innovations-policies/`
+- **Main Policy Hub:** `https://varshainnovations.github.io/varsha-innovations-policies/`
 - **Varsha Assistant (`com.varsha.assistant`):**
-  - **Privacy Policy:** `https://dearrajanish.github.io/varsha-innovations-policies/varsha-assistant/#privacy`
-  - **Permissions Disclosure:** `https://dearrajanish.github.io/varsha-innovations-policies/varsha-assistant/#permissions`
-  - **Terms & Conditions:** `https://dearrajanish.github.io/varsha-innovations-policies/varsha-assistant/#terms`
-  - **Account & Data Deletion:** `https://dearrajanish.github.io/varsha-innovations-policies/varsha-assistant/#delete-account`
+  - **Privacy Policy:** `https://varshainnovations.github.io/varsha-innovations-policies/varsha-assistant/#privacy`
+  - **Permissions Disclosure:** `https://varshainnovations.github.io/varsha-innovations-policies/varsha-assistant/#permissions`
+  - **Terms & Conditions:** `https://varshainnovations.github.io/varsha-innovations-policies/varsha-assistant/#terms`
+  - **Account & Data Deletion:** `https://varshainnovations.github.io/varsha-innovations-policies/varsha-assistant/#delete-account`
 
 ## Repository Structure
 
