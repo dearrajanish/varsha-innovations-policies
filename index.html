@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Policies & Privacy | Varsha Assistant</title>
-  <meta name="description" content="Official Privacy Policy, Terms & Conditions, Permissions Disclosure, and Data Deletion Guide for Varsha Assistant (com.varsha.assistant), Co-powered by RK Seller." />
+  <title>Our Policies | Varsha Innovations</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -13,554 +12,110 @@
       --muted: #64748b;
       --border: #e2e8f0;
       --accent: #0284c7;
-      --accent-soft: #e0f2fe;
-      --teal: #059669;
-      --teal-soft: #d1fae5;
-      --violet: #7c3aed;
-      --violet-soft: #ede9fe;
-      --rose: #e11d48;
-      --rose-soft: #ffe4e6;
-      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
-      --radius: 16px;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
     }
-
-    /* Top Navigation Bar */
-    .topbar {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .topbar-inner {
-      max-width: 960px;
+    .container {
+      max-width: 820px;
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 56px 20px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .header h1 {
+      font-size: 30px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .header p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      text-decoration: none;
+      color: inherit;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
-    }
-
-    .brand-badge {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #06b6d4, #6366f1);
-      color: #ffffff;
-      font-weight: 800;
-      font-size: 16px;
-      display: grid;
-      place-items: center;
-    }
-
-    .brand-name {
-      font-weight: 700;
-      font-size: 16px;
-      letter-spacing: -0.2px;
-    }
-
-    .brand-sub {
-      font-size: 11px;
-      color: var(--muted);
-      display: block;
-      margin-top: -2px;
-    }
-
-    .nav-pill {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 7px 14px;
-      border-radius: 999px;
-      text-decoration: none;
-      transition: opacity 0.2s;
-    }
-
-    .nav-pill:hover {
-      opacity: 0.85;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-
-    /* Hero Header */
-    .hero {
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto 36px;
-    }
-
-    .hero h1 {
-      font-size: 32px;
-      font-weight: 800;
-      letter-spacing: -0.6px;
-      margin-bottom: 10px;
-    }
-
-    .hero p {
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    .meta-strip {
-      display: inline-flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 16px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .meta-chip {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 4px 12px;
-      border-radius: 999px;
-    }
-
-    /* Quick Hub Cards (2x2 Grid like clean Policy Hub) */
-    .hub-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-      margin-bottom: 40px;
-    }
-
-    .hub-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      display: flex;
-      align-items: center;
       gap: 14px;
-      text-decoration: none;
-      color: inherit;
-      box-shadow: var(--shadow);
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
       transition: transform 0.16s ease, border-color 0.16s ease;
     }
-
-    .hub-card:hover {
+    .card:hover {
       transform: translateY(-2px);
-      border-color: #cbd5e1;
+      border-color: #94a3b8;
     }
-
-    .hub-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .icon-green { background: var(--teal-soft); color: var(--teal); }
-    .icon-blue { background: var(--accent-soft); color: var(--accent); }
-    .icon-violet { background: var(--violet-soft); color: var(--violet); }
-    .icon-rose { background: var(--rose-soft); color: var(--rose); }
-
-    .hub-text h2 {
-      font-size: 16px;
+    .card h2 {
+      font-size: 17px;
       font-weight: 700;
-      margin-bottom: 2px;
+      margin-bottom: 4px;
     }
-
-    .hub-text p {
+    .card p {
       font-size: 13px;
       color: var(--muted);
-      line-height: 1.4;
     }
-
-    .chevron {
-      margin-left: auto;
-      color: #94a3b8;
-      font-size: 18px;
-      font-weight: 600;
-    }
-
-    /* Policy Document Sections */
-    .doc-section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 28px;
-      margin-bottom: 24px;
-      box-shadow: var(--shadow);
-      scroll-margin-top: 84px;
-    }
-
-    .doc-section h2 {
-      font-size: 22px;
-      font-weight: 800;
-      margin-bottom: 6px;
-      letter-spacing: -0.3px;
-    }
-
-    .doc-subtitle {
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 20px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .doc-section h3 {
-      font-size: 16px;
-      font-weight: 700;
-      margin: 20px 0 8px;
-      color: #1e293b;
-    }
-
-    .doc-section p, .doc-section li {
-      font-size: 14.5px;
-      color: #334155;
-      margin-bottom: 8px;
-    }
-
-    .doc-section ul {
-      padding-left: 20px;
-      margin-bottom: 12px;
-    }
-
-    .perm-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 12px;
-      font-size: 13.5px;
-    }
-
-    .perm-table th, .perm-table td {
-      text-align: left;
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    .perm-table th {
-      background: #f1f5f9;
-      font-weight: 700;
-      color: #0f172a;
-    }
-
-    .highlight-box {
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin: 14px 0;
-      font-size: 13.5px;
-      color: #0c4a6e;
-    }
-
-    /* Support Banner (matching clean soft bottom card) */
-    .support-banner {
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-radius: var(--radius);
-      padding: 24px;
-      text-align: center;
-      margin-top: 32px;
-    }
-
-    .support-banner p {
-      font-size: 14px;
-      color: var(--muted);
-      margin-bottom: 8px;
-    }
-
-    .support-banner a {
+    .arrow {
+      font-size: 20px;
       color: var(--accent);
       font-weight: 700;
-      font-size: 15px;
-      text-decoration: none;
     }
-
-    footer {
-      text-align: center;
+    .support {
       margin-top: 32px;
-      font-size: 12.5px;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
       color: var(--muted);
     }
-
-    @media (max-width: 600px) {
-      .hero h1 { font-size: 26px; }
-      .doc-section { padding: 20px; }
-      .perm-table th:first-child, .perm-table td:first-child { width: 38%; }
+    .support a {
+      display: inline-block;
+      margin-top: 6px;
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
     }
   </style>
 </head>
 <body>
-
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a href="#top" class="brand">
-        <div class="brand-badge">V</div>
-        <div>
-          <span class="brand-name">Varsha Assistant</span>
-          <span class="brand-sub">Co-powered by RK Seller</span>
-        </div>
-      </a>
-      <a href="#contact" class="nav-pill">Contact Support</a>
+  <main class="container">
+    <div class="header">
+      <h1>Varsha Innovations &mdash; App Policies</h1>
+      <p>Official Privacy Policies, Terms, Permissions Disclosures, and Data Deletion Guides for our Android applications.</p>
     </div>
-  </header>
 
-  <main id="top" class="container">
-    <section class="hero">
-      <h1>Our Policies</h1>
-      <p>
-        At Varsha Innovations, we value user transparency, local-first security, and trust.
-        Review how <strong>Varsha Assistant</strong> collects, processes, and protects your data.
-      </p>
-      <div class="meta-strip">
-        <span class="meta-chip">Package: com.varsha.assistant</span>
-        <span class="meta-chip">Effective: December 3, 2026</span>
-        <span class="meta-chip">Support: support.varshainnovations@gmail.com</span>
-      </div>
-    </section>
-
-    <!-- Quick Hub Cards -->
-    <section class="hub-grid" aria-label="Policy Sections">
-      <a href="#privacy" class="hub-card">
-        <div class="hub-icon icon-green">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-          </svg>
+    <div class="grid">
+      <a class="card" href="./varsha-assistant/">
+        <div>
+          <h2>Varsha Assistant</h2>
+          <p>Privacy Policy, Terms, Permissions &amp; Account Deletion (com.varsha.assistant)</p>
         </div>
-        <div class="hub-text">
-          <h2>Privacy Policy</h2>
-          <p>How we handle account info, AI prompts, and local encryption.</p>
-        </div>
-        <span class="chevron">&rsaquo;</span>
+        <span class="arrow">&rsaquo;</span>
       </a>
+      <!-- Naye apps aane par yahan aise hi naya card add kar sakte hain -->
+    </div>
 
-      <a href="#terms" class="hub-card">
-        <div class="hub-icon icon-blue">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-          </svg>
-        </div>
-        <div class="hub-text">
-          <h2>Terms &amp; Conditions</h2>
-          <p>Rules, acceptable use, and AI assistant service limitations.</p>
-        </div>
-        <span class="chevron">&rsaquo;</span>
-      </a>
-
-      <a href="#permissions" class="hub-card">
-        <div class="hub-icon icon-violet">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-          </svg>
-        </div>
-        <div class="hub-text">
-          <h2>Permissions &amp; Data Safety</h2>
-          <p>Clear disclosure of optional Android permissions used by features.</p>
-        </div>
-        <span class="chevron">&rsaquo;</span>
-      </a>
-
-      <a href="#delete-account" class="hub-card">
-        <div class="hub-icon icon-rose">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="3 6 5 6 21 6"/>
-            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
-            <path d="M10 11v6M14 11v6"/>
-          </svg>
-        </div>
-        <div class="hub-text">
-          <h2>Account &amp; Data Deletion</h2>
-          <p>How to erase local memory, cloud data, or delete your account.</p>
-        </div>
-        <span class="chevron">&rsaquo;</span>
-      </a>
-    </section>
-
-    <!-- 1. Privacy Policy -->
-    <article id="privacy" class="doc-section">
-      <h2>1. Privacy Policy</h2>
-      <p class="doc-subtitle">Last Updated: December 3, 2026 &bull; Applicable to Varsha Assistant (com.varsha.assistant)</p>
-
-      <p>
-        Varsha Innovations (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) built <strong>Varsha Assistant</strong>
-        (Co-powered by RK Seller) as a personal AI productivity and device automation application.
-        This Privacy Policy explains what information is processed when you use our mobile application, why it is needed,
-        and the controls you have over your data.
-      </p>
-
-      <div class="highlight-box">
-        <strong>Zero-Cloud / Ghost Mode Option:</strong> You can use Varsha Assistant in Local Core or Ghost Mode, where chat logs are not saved to local Room databases and offline edge commands run strictly on your device without transmitting personal chat history.
-      </div>
-
-      <h3>1.1 Information We Collect &amp; Process</h3>
-      <ul>
-        <li><strong>Account &amp; Profile Information:</strong> When you sign in with Google or Email/Password via Firebase Authentication, we process your User ID (UID), email address, display name/username, and optional assistant preferences (such as selected persona, honorific, and toggle states).</li>
-        <li><strong>AI Chat &amp; Voice Queries:</strong> When you interact with online AI features powered by the Google Gemini API, your text prompts, optional image attachments you explicitly choose to share, and brief conversational context are sent securely over HTTPS/TLS to generate responses.</li>
-        <li><strong>App Diagnostics &amp; Crash Logs:</strong> We use Firebase Crashlytics and Firebase Analytics (when enabled) to collect non-personal crash stack traces, device model, OS version, and app performance telemetry to diagnose bugs and improve stability.</li>
-        <li><strong>User-Provided API Keys:</strong> Any API keys or preferences stored inside the Biometric API Vault are encrypted locally using Android Keystore (AES-256-GCM) and SQLCipher-encrypted databases.</li>
-      </ul>
-
-      <h3>1.2 Third-Party Services Used</h3>
-      <ul>
-        <li><strong>Google Firebase (Auth, Firestore, Crashlytics, Analytics, Cloud Messaging, Remote Config):</strong> Used for authentication, user settings synchronization, push notifications, remote configuration, and stability diagnostics.</li>
-        <li><strong>Google Gemini AI API:</strong> Processes user-initiated AI prompts and natural-language assistant requests.</li>
-        <li><strong>Google Play Services &amp; Credential Manager:</strong> Used for secure Google Sign-In and Play Store app integrity verification.</li>
-      </ul>
-
-      <h3>1.3 Minimal-Permission &amp; Privacy-First Architecture</h3>
-      <p>
-        Varsha Assistant does <strong>not</strong> declare or request Contacts, Phone/Call Log, SMS, Location, Camera, Background Storage, or Advertising ID (<code>AD_ID</code>) permissions. When you optionally attach a photo, pick a document, choose an ignored contact, dial a number, or draft an SMS, the app hands off directly to the official Android system picker or system dialer/messaging app.
-      </p>
-
-      <h3>1.4 No Sale of Personal Data &amp; No Third-Party Ads</h3>
-      <p>
-        Varsha Assistant does <strong>not</strong> sell, rent, or trade your personal information, messages, or assistant memories to third parties or advertising networks. Advertising ID permissions are explicitly stripped from the app manifest, and no third-party behavioral ads are shown.
-      </p>
-
-      <h3>1.5 Data Security &amp; Encryption</h3>
-      <p>
-        All network communication with Firebase and Google AI endpoints uses industry-standard HTTPS/TLS encryption in transit. Sensitive on-device preferences, API keys, and local chat/memory databases are encrypted at rest using <code>EncryptedSharedPreferences</code> (AES-256-GCM) and SQLCipher.
-      </p>
-
-      <h3>1.6 Children&rsquo;s Privacy</h3>
-      <p>
-        Varsha Assistant is not directed to children under the age of 13 (or the applicable age of digital consent in your region). We do not knowingly collect personal information from children. If you believe a child has provided personal data, please contact us for immediate deletion.
-      </p>
-    </article>
-
-    <!-- 2. Permissions & Data Safety Disclosure -->
-    <article id="permissions" class="doc-section">
-      <h2>2. App Permissions &amp; Sensitive API Disclosure</h2>
-      <p class="doc-subtitle">Every optional runtime or special permission is explained before activation and triggered only when you enable the feature.</p>
-
-      <table class="perm-table">
-        <thead>
-          <tr>
-            <th>Permission / Service</th>
-            <th>Feature Purpose &amp; Data Handling</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Internet &amp; Network State</strong><br>(<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
-            <td>Used for Firebase sign-in/sync, user-initiated online AI queries, live web search, and crash diagnostics. Offline device commands continue to work without internet.</td>
-          </tr>
-          <tr>
-            <td><strong>Microphone</strong><br>(<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>)</td>
-            <td>Used strictly for voice commands, multilingual speech-to-text queries, and optional background wake-word mode when explicitly enabled by the user. Audio is never recorded silently for advertising or third-party profiling.</td>
-          </tr>
-          <tr>
-            <td><strong>Notifications</strong><br>(<code>POST_NOTIFICATIONS</code>)</td>
-            <td>Displays user-requested reminders, scheduled task alerts, WhatsApp executive memos, and active foreground voice service indicators.</td>
-          </tr>
-          <tr>
-            <td><strong>Notification Listener</strong><br>(<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>, optional)</td>
-            <td>Powers the optional <em>WhatsApp Auto-Responder</em> when explicitly enabled in Settings (with quick-pause and an on-device audit log). Automatically skips group chats, verified business/commercial bots, OTPs, and user-ignored contacts. Notification text is processed ephemerally and never sold or uploaded for profiling.</td>
-          </tr>
-          <tr>
-            <td><strong>Accessibility Service</strong><br>(<code>BIND_ACCESSIBILITY_SERVICE</code>, optional)</td>
-            <td>Used solely to perform user-requested hands-free UI automation (such as Air Gestures scrolling or voice-triggered WhatsApp send) when manually granted in Android Accessibility Settings. Never collects passwords, banking inputs, or unrelated screen contents.</td>
-          </tr>
-          <tr>
-            <td><strong>Alarms, Audio &amp; System Overlay</strong><br>(<code>SET_ALARM</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>SYSTEM_ALERT_WINDOW</code>, <code>MODIFY_AUDIO_SETTINGS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td>
-            <td>Enables voice-triggered alarms and scheduled tasks, audio volume/focus management, haptic feedback, and the optional Floating Assistant Orb overlay.</td>
-          </tr>
-          <tr>
-            <td><strong>Zero Restricted Permissions</strong><br>(No Contacts / Call Log / SMS / Location / Camera / Storage / Ad ID)</td>
-            <td>For your privacy, Varsha Assistant does <strong>not</strong> request <code>READ_CONTACTS</code>, <code>READ_CALL_LOG</code>, <code>READ_SMS</code>, <code>ACCESS_FINE_LOCATION</code>, <code>CAMERA</code>, or <code>AD_ID</code>.</td>
-          </tr>
-        </tbody>
-      </table>
-    </article>
-
-    <!-- 3. Terms & Conditions -->
-    <article id="terms" class="doc-section">
-      <h2>3. Terms &amp; Conditions</h2>
-      <p class="doc-subtitle">By downloading or using Varsha Assistant, you agree to the following terms.</p>
-
-      <h3>3.1 License &amp; Permitted Use</h3>
-      <p>
-        Varsha Innovations grants you a limited, non-exclusive, non-transferable, revocable license to use Varsha Assistant for lawful personal productivity and device assistance purposes. You agree not to misuse, reverse-engineer, bypass security protections, or use automation features to send spam or unsolicited messages.
-      </p>
-
-      <h3>3.2 AI-Generated Responses Disclaimer</h3>
-      <p>
-        Varsha Assistant integrates generative AI models that may occasionally produce inaccurate, incomplete, or unexpected outputs. Automated replies and AI suggestions are provided on an &ldquo;as-is&rdquo; basis. You remain responsible for reviewing critical actions (such as messages, alarms, and device controls), and can enable optional pre-send confirmation in Settings.
-      </p>
-
-      <h3>3.3 Service Availability &amp; Updates</h3>
-      <p>
-        We may update app features, AI model configurations, security checks, and these policies from time to time. Continued use of the application after updates constitutes acceptance of the revised terms.
-      </p>
-    </article>
-
-    <!-- 4. Account & Data Deletion -->
-    <article id="delete-account" class="doc-section">
-      <h2>4. Account &amp; Data Deletion</h2>
-      <p class="doc-subtitle">You can permanently erase your account and data directly inside the app or by email request.</p>
-
-      <h3>Option A: Delete Directly Inside the App (Instant)</h3>
-      <ul>
-        <li>Open <strong>Settings &rarr; Delete Account &amp; Erase All Data</strong> inside Varsha Assistant to permanently delete your Firebase Authentication account, synced Firestore profile, local encrypted chats, memories, API keys, and WhatsApp audit logs.</li>
-        <li>To clear history without deleting your login, open <strong>Settings &rarr; Clear All Chats &amp; Saved Memories</strong>.</li>
-        <li>You can also uninstall the app or clear storage in Android <strong>Settings &rarr; Apps &rarr; Varsha Assistant &rarr; Storage &rarr; Clear Storage</strong> to remove all on-device data.</li>
-      </ul>
-
-      <h3>Option B: Request Complete Cloud Account Deletion via Email</h3>
-      <p>
-        If you no longer have access to the app on your device and want us to permanently delete your Firebase Authentication account and any synced Firestore profile associated with your email address:
-      </p>
-      <ul>
-        <li>Email <a href="mailto:support.varshainnovations@gmail.com?subject=Varsha%20Assistant%20Account%20Deletion%20Request">support.varshainnovations@gmail.com</a> from your registered email address with the subject line: <code>Varsha Assistant Account Deletion Request</code>.</li>
-        <li>Your cloud user record and synced preference profile will be permanently deleted within <strong>7 business days</strong>, and confirmation will be sent to your email.</li>
-      </ul>
-    </article>
-
-    <!-- Support Banner -->
-    <section id="contact" class="support-banner">
-      <p>Need clarification regarding privacy, permissions, or account deletion? Reach out to our team anytime.</p>
-      <a href="mailto:support.varshainnovations@gmail.com">Contact Developer Support (support.varshainnovations@gmail.com)</a>
-    </section>
-
-    <footer>
-      &copy; 2026 Varsha Innovations &bull; Varsha Assistant &bull; Co-powered by RK Seller
-    </footer>
+    <div class="support">
+      <div>Need help or have privacy questions?</div>
+      <a href="mailto:support.varshainnovations@gmail.com">Contact Support (support.varshainnovations@gmail.com)</a>
+    </div>
   </main>
-
 </body>
 </html>
