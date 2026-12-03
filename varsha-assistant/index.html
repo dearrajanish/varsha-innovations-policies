@@ -347,8 +347,8 @@
       </p>
       <div class="meta-strip">
         <span class="meta-chip">Package: com.varsha.assistant</span>
-        <span class="meta-chip">Effective: November 28, 2026</span>
-        <span class="meta-chip">Support: rkvrku@gmail.com</span>
+        <span class="meta-chip">Effective: December 3, 2026</span>
+        <span class="meta-chip">Support: support.varshainnovations@gmail.com</span>
       </div>
     </section>
 
@@ -414,7 +414,7 @@
     <!-- 1. Privacy Policy -->
     <article id="privacy" class="doc-section">
       <h2>1. Privacy Policy</h2>
-      <p class="doc-subtitle">Last Updated: November 28, 2026 &bull; Applicable to Varsha Assistant (com.varsha.assistant)</p>
+      <p class="doc-subtitle">Last Updated: December 3, 2026 &bull; Applicable to Varsha Assistant (com.varsha.assistant)</p>
 
       <p>
         Varsha Innovations (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) built <strong>Varsha Assistant</strong>
@@ -442,17 +442,22 @@
         <li><strong>Google Play Services &amp; Credential Manager:</strong> Used for secure Google Sign-In and Play Store app integrity verification.</li>
       </ul>
 
-      <h3>1.3 No Sale of Personal Data &amp; No Third-Party Ads</h3>
+      <h3>1.3 Minimal-Permission &amp; Privacy-First Architecture</h3>
       <p>
-        Varsha Assistant does <strong>not</strong> sell, rent, or trade your personal information, contacts, call logs, messages, or location data to third parties or advertising networks. The application does not display third-party behavioral advertisements.
+        Varsha Assistant does <strong>not</strong> declare or request Contacts, Phone/Call Log, SMS, Location, Camera, Background Storage, or Advertising ID (<code>AD_ID</code>) permissions. When you optionally attach a photo, pick a document, choose an ignored contact, dial a number, or draft an SMS, the app hands off directly to the official Android system picker or system dialer/messaging app.
       </p>
 
-      <h3>1.4 Data Security &amp; Encryption</h3>
+      <h3>1.4 No Sale of Personal Data &amp; No Third-Party Ads</h3>
       <p>
-        All network communication with Firebase and Google AI endpoints uses industry-standard HTTPS/TLS encryption in transit. Sensitive on-device preferences and local memory records are encrypted at rest using <code>EncryptedSharedPreferences</code> (AES-256-GCM) and SQLCipher.
+        Varsha Assistant does <strong>not</strong> sell, rent, or trade your personal information, messages, or assistant memories to third parties or advertising networks. Advertising ID permissions are explicitly stripped from the app manifest, and no third-party behavioral ads are shown.
       </p>
 
-      <h3>1.5 Children&rsquo;s Privacy</h3>
+      <h3>1.5 Data Security &amp; Encryption</h3>
+      <p>
+        All network communication with Firebase and Google AI endpoints uses industry-standard HTTPS/TLS encryption in transit. Sensitive on-device preferences, API keys, and local chat/memory databases are encrypted at rest using <code>EncryptedSharedPreferences</code> (AES-256-GCM) and SQLCipher.
+      </p>
+
+      <h3>1.6 Children&rsquo;s Privacy</h3>
       <p>
         Varsha Assistant is not directed to children under the age of 13 (or the applicable age of digital consent in your region). We do not knowingly collect personal information from children. If you believe a child has provided personal data, please contact us for immediate deletion.
       </p>
@@ -461,7 +466,7 @@
     <!-- 2. Permissions & Data Safety Disclosure -->
     <article id="permissions" class="doc-section">
       <h2>2. App Permissions &amp; Sensitive API Disclosure</h2>
-      <p class="doc-subtitle">Every sensitive Android permission is optional and activated only when you enable the corresponding assistant feature.</p>
+      <p class="doc-subtitle">Every optional runtime or special permission is explained before activation and triggered only when you enable the feature.</p>
 
       <table class="perm-table">
         <thead>
@@ -472,36 +477,32 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong>Microphone</strong><br>(<code>RECORD_AUDIO</code>)</td>
-            <td>Used strictly for voice commands, speech-to-text queries, and optional wake-word detection when activated by the user. Audio is never recorded silently for advertising or third-party sharing.</td>
+            <td><strong>Internet &amp; Network State</strong><br>(<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
+            <td>Used for Firebase sign-in/sync, user-initiated online AI queries, live web search, and crash diagnostics. Offline device commands continue to work without internet.</td>
           </tr>
           <tr>
-            <td><strong>Notification Listener</strong><br>(<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>)</td>
-            <td>Powers the optional <em>WhatsApp Auto-Responder / Secretary</em> feature when explicitly enabled in Settings. Automatically ignores group chats, automated commercial bots, OTPs, and user-selected ignored/VIP contacts. Notification content is processed ephemerally in memory and never sold or uploaded for profiling.</td>
+            <td><strong>Microphone</strong><br>(<code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>)</td>
+            <td>Used strictly for voice commands, multilingual speech-to-text queries, and optional background wake-word mode when explicitly enabled by the user. Audio is never recorded silently for advertising or third-party profiling.</td>
           </tr>
           <tr>
-            <td><strong>Phone &amp; Call Screening</strong><br>(<code>READ_PHONE_STATE</code>, <code>READ_CALL_LOG</code>, <code>CALL_PHONE</code>, <code>ANSWER_PHONE_CALLS</code>)</td>
-            <td>Enables hands-free calling by voice command, caller announcement, VIP whitelist filtering, and the optional <em>AI Call Assistant / Call Screening</em> mode. Call logs remain on your device and are not shared with third parties.</td>
+            <td><strong>Notifications</strong><br>(<code>POST_NOTIFICATIONS</code>)</td>
+            <td>Displays user-requested reminders, scheduled task alerts, WhatsApp executive memos, and active foreground voice service indicators.</td>
           </tr>
           <tr>
-            <td><strong>SMS</strong><br>(<code>SEND_SMS</code>, <code>RECEIVE_SMS</code>)</td>
-            <td>Used only when the user explicitly instructs the assistant to send an SMS or enables emergency/offline SMS actions. SMS messages are never scraped for marketing or telemetry.</td>
+            <td><strong>Notification Listener</strong><br>(<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>, optional)</td>
+            <td>Powers the optional <em>WhatsApp Auto-Responder</em> when explicitly enabled in Settings (with quick-pause and an on-device audit log). Automatically skips group chats, verified business/commercial bots, OTPs, and user-ignored contacts. Notification text is processed ephemerally and never sold or uploaded for profiling.</td>
           </tr>
           <tr>
-            <td><strong>Contacts</strong><br>(<code>READ_CONTACTS</code>)</td>
-            <td>Resolves contact names and phone numbers locally on-device for voice dialing, WhatsApp messaging, caller identification, and VIP/Ignored contact filters. Your address book is not uploaded to external servers.</td>
+            <td><strong>Accessibility Service</strong><br>(<code>BIND_ACCESSIBILITY_SERVICE</code>, optional)</td>
+            <td>Used solely to perform user-requested hands-free UI automation (such as Air Gestures scrolling or voice-triggered WhatsApp send) when manually granted in Android Accessibility Settings. Never collects passwords, banking inputs, or unrelated screen contents.</td>
           </tr>
           <tr>
-            <td><strong>Location</strong><br>(<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_BACKGROUND_LOCATION</code>)</td>
-            <td>Powers optional location-aware routines and geofencing triggers configured by the user. Background location is accessed only if you explicitly create location-triggered routines.</td>
+            <td><strong>Alarms, Audio &amp; System Overlay</strong><br>(<code>SET_ALARM</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>SYSTEM_ALERT_WINDOW</code>, <code>MODIFY_AUDIO_SETTINGS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td>
+            <td>Enables voice-triggered alarms and scheduled tasks, audio volume/focus management, haptic feedback, and the optional Floating Assistant Orb overlay.</td>
           </tr>
           <tr>
-            <td><strong>Accessibility Service</strong><br>(<code>BIND_ACCESSIBILITY_SERVICE</code>)</td>
-            <td>Used solely to perform user-requested hands-free UI automation and assistive voice navigation when manually granted in Android Accessibility Settings. Never collects passwords, banking inputs, or unrelated screen contents.</td>
-          </tr>
-          <tr>
-            <td><strong>Camera &amp; Biometrics</strong><br>(<code>CAMERA</code>, <code>USE_BIOMETRIC</code>)</td>
-            <td>Camera is used only when capturing an image for visual AI assistance or optional user-enabled anti-theft security events. Biometrics secure access to the app and local API Key Vault.</td>
+            <td><strong>Zero Restricted Permissions</strong><br>(No Contacts / Call Log / SMS / Location / Camera / Storage / Ad ID)</td>
+            <td>For your privacy, Varsha Assistant does <strong>not</strong> request <code>READ_CONTACTS</code>, <code>READ_CALL_LOG</code>, <code>READ_SMS</code>, <code>ACCESS_FINE_LOCATION</code>, <code>CAMERA</code>, or <code>AD_ID</code>.</td>
           </tr>
         </tbody>
       </table>
@@ -519,7 +520,7 @@
 
       <h3>3.2 AI-Generated Responses Disclaimer</h3>
       <p>
-        Varsha Assistant integrates generative AI models that may occasionally produce inaccurate, incomplete, or unexpected outputs. Automated replies, call screening decisions, and AI suggestions are provided on an &ldquo;as-is&rdquo; basis. You remain responsible for reviewing critical actions (such as calls, messages, alarms, and device controls).
+        Varsha Assistant integrates generative AI models that may occasionally produce inaccurate, incomplete, or unexpected outputs. Automated replies and AI suggestions are provided on an &ldquo;as-is&rdquo; basis. You remain responsible for reviewing critical actions (such as messages, alarms, and device controls), and can enable optional pre-send confirmation in Settings.
       </p>
 
       <h3>3.3 Service Availability &amp; Updates</h3>
@@ -531,20 +532,21 @@
     <!-- 4. Account & Data Deletion -->
     <article id="delete-account" class="doc-section">
       <h2>4. Account &amp; Data Deletion</h2>
-      <p class="doc-subtitle">How to delete your synced cloud account and local assistant data at any time.</p>
+      <p class="doc-subtitle">You can permanently erase your account and data directly inside the app or by email request.</p>
 
-      <h3>Option A: Clear On-Device Data Directly</h3>
+      <h3>Option A: Delete Directly Inside the App (Instant)</h3>
       <ul>
-        <li>Open <strong>Settings &rarr; Log Out of Varsha</strong> inside the app to end your active session.</li>
-        <li>Or open Android <strong>Settings &rarr; Apps &rarr; Varsha Assistant &rarr; Storage &rarr; Clear Storage</strong> (or uninstall the app) to erase all local encrypted databases, preferences, and cached voice/chat memory.</li>
+        <li>Open <strong>Settings &rarr; Delete Account &amp; Erase All Data</strong> inside Varsha Assistant to permanently delete your Firebase Authentication account, synced Firestore profile, local encrypted chats, memories, API keys, and WhatsApp audit logs.</li>
+        <li>To clear history without deleting your login, open <strong>Settings &rarr; Clear All Chats &amp; Saved Memories</strong>.</li>
+        <li>You can also uninstall the app or clear storage in Android <strong>Settings &rarr; Apps &rarr; Varsha Assistant &rarr; Storage &rarr; Clear Storage</strong> to remove all on-device data.</li>
       </ul>
 
-      <h3>Option B: Request Complete Cloud Account Deletion</h3>
+      <h3>Option B: Request Complete Cloud Account Deletion via Email</h3>
       <p>
-        To permanently delete your Firebase Authentication account and any synced Firestore profile or settings document associated with your email address:
+        If you no longer have access to the app on your device and want us to permanently delete your Firebase Authentication account and any synced Firestore profile associated with your email address:
       </p>
       <ul>
-        <li>Email <a href="mailto:rkvrku@gmail.com?subject=Varsha%20Assistant%20Account%20Deletion%20Request">rkvrku@gmail.com</a> from your registered email address with the subject line: <code>Varsha Assistant Account Deletion Request</code>.</li>
+        <li>Email <a href="mailto:support.varshainnovations@gmail.com?subject=Varsha%20Assistant%20Account%20Deletion%20Request">support.varshainnovations@gmail.com</a> from your registered email address with the subject line: <code>Varsha Assistant Account Deletion Request</code>.</li>
         <li>Your cloud user record and synced preference profile will be permanently deleted within <strong>7 business days</strong>, and confirmation will be sent to your email.</li>
       </ul>
     </article>
@@ -552,7 +554,7 @@
     <!-- Support Banner -->
     <section id="contact" class="support-banner">
       <p>Need clarification regarding privacy, permissions, or account deletion? Reach out to our team anytime.</p>
-      <a href="mailto:rkvrku@gmail.com">Contact Developer Support (rkvrku@gmail.com)</a>
+      <a href="mailto:support.varshainnovations@gmail.com">Contact Developer Support (support.varshainnovations@gmail.com)</a>
     </section>
 
     <footer>
