@@ -30,4 +30,4 @@ Official public repository hosting Privacy Policies, Terms & Conditions, Android
 ## Developer Support
 
 - **Organization:** Varsha Innovations
-- **Contact Email:** rkvrku@gmail.com
+- **Contact Email:** support.varshainnovations@gmail.com
